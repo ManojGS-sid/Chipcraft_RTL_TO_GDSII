@@ -1,0 +1,43 @@
+# Icarus Verilog / Simulation outputs
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+*.out
+sim/*
+!sim/.gitkeep
+
+# Xilinx Vivado generated artifacts
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+.Xil/
+*.bit
+*.ltx
+
+# OpenLane / Physical Design run outputs
+runs/
+*/runs/
+openlane/*/runs/
+*.gds
+*.lef
+*.def
+*.spef
+*.sdf
+*.odb
+
+# OS & VS Code junk
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*~
